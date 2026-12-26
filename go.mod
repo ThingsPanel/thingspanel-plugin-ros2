@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/ros2
+module github.com/ThingsPanel/thingspanel-plugin-ros2
 
 go 1.22
 

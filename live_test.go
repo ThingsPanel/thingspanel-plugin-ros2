@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ThingsPanel/thingspanel-connector-kit/connectors/ros2/internal/labsim"
+	"github.com/ThingsPanel/thingspanel-plugin-ros2/internal/labsim"
 )
 
 func TestLiveROS2Case(t *testing.T) {

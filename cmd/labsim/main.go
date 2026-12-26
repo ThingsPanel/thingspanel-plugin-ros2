@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/ThingsPanel/thingspanel-connector-kit/connectors/ros2/internal/labsim"
+	"github.com/ThingsPanel/thingspanel-plugin-ros2/internal/labsim"
 )
 
 func main() {
